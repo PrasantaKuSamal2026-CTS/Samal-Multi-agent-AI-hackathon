@@ -1,2 +1,2 @@
-# Samal-Multi-agent-AI-hackathon(Provider Search & Claims Recommendation Assistant)
+# Samal-Multi-agent-AI-hackathon
 Multi-agent AI system built using Neuro SAN
