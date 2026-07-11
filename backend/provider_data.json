@@ -1,0 +1,153 @@
+[
+  {
+    "provider_id": "P1001",
+    "first_name": "John",
+    "last_name": "Smith",
+    "provider_type": "Individual",
+    "zip_code": "10001",
+    "network_type": "NON-PAR",
+    "status": "Active",
+    "allowed_amount": "150"
+  },
+  {
+    "provider_id": "P1002",
+    "first_name": "Sarah",
+    "last_name": "Wilson",
+    "provider_type": "Individual",
+    "zip_code": "10002",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "200"
+  },
+  {
+    "provider_id": "P1003",
+    "first_name": "Michael",
+    "last_name": "Brown",
+    "provider_type": "Individual",
+    "zip_code": "10003",
+    "network_type": "NON-PAR",
+    "status": "Inactive",
+    "allowed_amount": "175"
+  },
+  {
+    "provider_id": "P1004",
+    "first_name": "Emily",
+    "last_name": "Davis",
+    "provider_type": "Individual",
+    "zip_code": "10004",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "190"
+  },
+  {
+    "provider_id": "P1005",
+    "first_name": "Robert",
+    "last_name": "Taylor",
+    "provider_type": "Individual",
+    "zip_code": "10005",
+    "network_type": "NON-PAR",
+    "status": "Active",
+    "allowed_amount": "160"
+  },
+  {
+    "provider_id": "P1006",
+    "first_name": "Jessica",
+    "last_name": "Anderson",
+    "provider_type": "Individual",
+    "zip_code": "10006",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "210"
+  },
+  {
+    "provider_id": "P1007",
+    "first_name": "David",
+    "last_name": "Martinez",
+    "provider_type": "Individual",
+    "zip_code": "10007",
+    "network_type": "NON-PAR",
+    "status": "Active",
+    "allowed_amount": "185"
+  },
+  {
+    "provider_id": "P1008",
+    "first_name": "Amanda",
+    "last_name": "Thomas",
+    "provider_type": "Individual",
+    "zip_code": "10008",
+    "network_type": "PAR",
+    "status": "Inactive",
+    "allowed_amount": "220"
+  },
+  {
+    "provider_id": "P1009",
+    "first_name": "William",
+    "last_name": "Jackson",
+    "provider_type": "Individual",
+    "zip_code": "10009",
+    "network_type": "NON-PAR",
+    "status": "Active",
+    "allowed_amount": "195"
+  },
+  {
+    "provider_id": "P1010",
+    "first_name": "Olivia",
+    "last_name": "White",
+    "provider_type": "Individual",
+    "zip_code": "10010",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "205"
+  },
+
+  {
+    "provider_id": "G2001",
+    "first_name": "ABC",
+    "last_name": "Dental Group",
+    "provider_type": "Group",
+    "zip_code": "20001",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "250"
+  },
+  {
+    "provider_id": "G2002",
+    "first_name": "Elite",
+    "last_name": "Medical Group",
+    "provider_type": "Group",
+    "zip_code": "20002",
+    "network_type": "NON-PAR",
+    "status": "Active",
+    "allowed_amount": "275"
+  },
+  {
+    "provider_id": "G2003",
+    "first_name": "Prime",
+    "last_name": "Healthcare Associates",
+    "provider_type": "Group",
+    "zip_code": "20003",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "300"
+  },
+  {
+    "provider_id": "G2004",
+    "first_name": "United",
+    "last_name": "Specialty Clinic",
+    "provider_type": "Group",
+    "zip_code": "20004",
+    "network_type": "NON-PAR",
+    "status": "Inactive",
+    "allowed_amount": "225"
+  },
+  {
+    "provider_id": "G2005",
+    "first_name": "Advanced",
+    "last_name": "Provider Network",
+    "provider_type": "Group",
+    "zip_code": "20005",
+    "network_type": "PAR",
+    "status": "Active",
+    "allowed_amount": "320"
+  }
+]
